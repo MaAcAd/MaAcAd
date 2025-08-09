@@ -1,9 +1,9 @@
-¡Hola, soy María! 👋
-
-
 <p align="center">
 <img src="https://github.com/MaAcAd/my_profile_images/blob/main/Banner%20perfil%20githubjpg.jpg" alt="Mi Banner de Perfil">
 </p>
+
+¡Hola, soy María! 👋
+
 
 Me apasiona el análisis de datos y estoy motivada por aprender cada día más sobre programación, especialmente en SQL, R y Python. Estoy desarrollando mis habilidades para la extracción, transformación y modelado de datos, con el objetivo de generar insights que apoyen la toma de decisiones estratégicas.
 
